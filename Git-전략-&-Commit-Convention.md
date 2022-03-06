@@ -23,6 +23,7 @@ README 수정
 
 - 제목에 issue를 prefix 작성합니다.
 - 본문은 사용하지 않습니다.
-- docs 수정은 예외적으로 prefix를 붙이지 않습니다.
+- feature, refactor, chore 등의 prefix는 사용하지 않습니다.
+    - 대부분 issue 단위로 작업되며, issue 조차 필요없을 정도로 작은 작업은 prefix 없이 commit 합니다.
 
 
