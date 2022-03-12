@@ -31,6 +31,7 @@ README 수정
 ### PR review
 
 - 모든 conversation이 resolve되고, 1명 이상의 approve가 있어야만 머지 가능합니다.
+    - 하지만 학습을 위해 2명 모두의 approve 후 merge를 권장합니다.
     - main branch protection이 걸려있습니다.
 - 각 conversation은 마지막 comment에 리뷰어가 👍 를 담으로서 완결됩니다.
     - PR 작성자는 이를 확인하고 코드 수정이 필요하다면 수정 후 resolve 합니다.
