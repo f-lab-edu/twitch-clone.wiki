@@ -30,11 +30,13 @@ README 수정
 
 ### PR review
 
-- 모든 conversation이 resolve되고, 1명 이상의 approve가 있어야만 머지 가능합니다.
+1. 모든 conversation이 resolve되고, 1명 이상의 approve가 있어야만 머지 가능합니다.
     - 하지만 학습을 위해 2명 모두의 approve 후 merge를 권장합니다.
     - main branch protection이 걸려있습니다.
-- 각 conversation은 마지막 comment에 리뷰어가 👍 를 담으로서 완결됩니다.
+2. 각 conversation은 마지막 comment에 리뷰어가 👍 를 담으로서 완결됩니다.
     - PR 작성자는 이를 확인하고 코드 수정이 필요하다면 수정 후 resolve 합니다.
-- 필수적이지 않은 수정 및 정보성 코멘트는 `Nit`를 prefix로서 추가합니다.
+3. 👀 가 달린 comment는 멘토님의 의견을 요청하는 것으로 resolve하지 않습니다.
+    - 멘토님을 태그하는 것을 권장합니다.
+4. 필수적이지 않은 수정 및 정보성 코멘트는 `Nit`를 prefix로서 추가합니다.
     - 리뷰어들은 항상 무엇인가 더 나은 방법이 있을 수 있다는 의견을 자유롭게 남길 수 있어야 합니다.  
 그러나 그것이 그다지 중요하지 않다면 `Nit`와 같은 접두어를 붙여 코드 작성자가 선택할 수 있도록 해야 합니다.
