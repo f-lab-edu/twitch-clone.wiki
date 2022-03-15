@@ -13,15 +13,15 @@
 
 ```text
 // example
-ISSUE-12 회원 가입 개발
-ISSUE-19 스트리머 등록 개발
-ISSUE-21 스트리머 해지 개발
+#12 회원 가입 개발
+#19 스트리머 등록 개발
+#21 스트리머 해지 개발
 
 README 수정
 회원 가입 시퀀스 다이어그램 수정
 ```
 
-- 제목에 issue를 prefix 작성합니다.
+- 제목에 issue 번호를 `#`을 붙여 prefix로 작성합니다.
 - 본문은 사용하지 않습니다.
 - feature, refactor, chore 등의 prefix는 사용하지 않습니다.
     - 대부분 issue 단위로 작업되며, issue 조차 필요없을 정도로 작은 작업은 prefix 없이 commit 합니다.
